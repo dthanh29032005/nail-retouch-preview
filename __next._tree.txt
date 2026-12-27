@@ -1,3 +1,4 @@
-:HL["/nail-retouch-preview/_next/static/css/a2e4b5467d592e76.css","style"]
+:HL["/nail-retouch-preview/_next/static/css/edaa1ad333dc1291.css","style"]
+:HL["/nail-retouch-preview/_next/static/css/5389ea575003ce33.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"AnCKI5zdCgh93uaeq6Ev_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"IjA_9Owe57kWIYp71ndkp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
