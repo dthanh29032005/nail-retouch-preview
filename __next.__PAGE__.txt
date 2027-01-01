@@ -1,22 +1,22 @@
 1:"$Sreact.fragment"
-2:I[7987,[],""]
-3:I[9007,[],""]
-7:I[9678,[],"ClientPageRoot"]
-8:"static/chunks/453-2627cc2e8882c3d6.js"
-9:"static/chunks/app/page-ea27063189843ef4.js"
-a:I[6109,["453","$8","974","$9"],"default"]
-d:I[9181,[],"OutletBoundary"]
+2:I[2483,[],""]
+3:I[7631,[],""]
+7:I[2446,[],"ClientPageRoot"]
+8:"static/chunks/488-3f38b30ba3ca4871.js"
+9:"static/chunks/app/page-80fd22866298fcf7.js"
+a:I[7049,["488","$8","974","$9"],"default"]
+d:I[4090,[],"OutletBoundary"]
 e:"$Sreact.suspense"
 11:"ViewportBoundary"
-12:I[9181,[],"$11"]
+12:I[4090,[],"$11"]
 13:"MetadataBoundary"
-14:I[9181,[],"$13"]
-15:I[8607,[],"IconMark"]
-:HL["/nail-retouch-preview/_next/static/css/cfa3c8fefec3ec35.css","style"]
-:HL["/nail-retouch-preview/_next/static/css/4f0df4df75f55092.css","style"]
+14:I[4090,[],"$13"]
+15:I[255,[],"IconMark"]
+:HL["/nail-retouch-preview/_next/static/css/17810c295e248d94.css","style"]
+:HL["/nail-retouch-preview/_next/static/css/28ac2686f2f17be6.css","style"]
 5:X
-6:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L7",null,{"Component":"$a","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@b","$@c"]}}],[["$","link","0",{"rel":"stylesheet","href":"/nail-retouch-preview/_next/static/css/4f0df4df75f55092.css","precedence":"next"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$5"}}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/nail-retouch-preview/_next/static/css/cfa3c8fefec3ec35.css","precedence":"next"}]],["$","html",null,{"lang":"vi","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Phương Anh Nail Studio — Nail Art"}],["$","meta","1",{"name":"description","content":"Khám phá 27 bộ nail, xem video cận cảnh và đặt lịch tư vấn mẫu cùng Trần Phương Anh."}],["$","link","2",{"rel":"icon","href":"/nail-retouch-preview/icon.svg?11693fed99c1f4d8","type":"image/svg+xml","sizes":"any"}],["$","$L15","3",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$5"}},"u":"$@17","b":"fdtPgE6DGMAVI8NEvneMs"}
+6:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L7",null,{"Component":"$a","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@b","$@c"]}}],[["$","link","0",{"rel":"stylesheet","href":"/nail-retouch-preview/_next/static/css/28ac2686f2f17be6.css","precedence":"next"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$5"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/nail-retouch-preview/_next/static/css/17810c295e248d94.css","precedence":"next"}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var l=new URLSearchParams(location.search).get(\"lang\")||localStorage.getItem(\"studio-lang\");if(l==\"en\"||l==\"ko\")document.documentElement.classList.add(\"translating\")}catch(e){}"}}]}],["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Phương Anh Nail Studio — Nail Art"}],["$","meta","1",{"name":"description","content":"Khám phá 27 bộ nail, xem video cận cảnh và đặt lịch tư vấn mẫu cùng Trần Phương Anh."}],["$","link","2",{"rel":"icon","href":"/nail-retouch-preview/icon.svg?11693fed99c1f4d8","type":"image/svg+xml","sizes":"any"}],["$","$L15","3",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$5"}},"u":"$@17","b":"Zjtp2MudTUOyK-bly1jhq"}
 b:{}
 c:"$6:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 f:null
